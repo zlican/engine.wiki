@@ -1,7 +1,7 @@
 ## 安装
 
 ### 开发
-首先，克隆项目并下载依赖：
+克隆项目并下载依赖：
 
 ```bash
 git clone https://github.com/zlican/engine.git
