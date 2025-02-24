@@ -1,11 +1,35 @@
 ## 安装
 
+### 开发
 首先，克隆项目并下载依赖：
 
 ```bash
 git clone https://github.com/zlican/engine.git
 cd engine
 go mod download
+```
+
+### 集成
+#### 获取 zlican/engine 包:
+在你的项目目录下，使用 go get 命令来获取 zlican/engine 包及其依赖：
+
+```bash
+go get github.com/zlican/engine
+```
+
+这会将 zlican/engine 下载到你的 GOPATH 或使用 Go Modules (如果你的项目使用了 Go Modules)。
+
+#### 导入 zlican/engine 包:
+在你的 Go 代码文件中，导入你需要的 zlican/engine 包。 例如，如果你要使用 Indexer 和 types 包，你需要添加以下导入语句：
+
+```go
+import (
+    indexservice "github.com/zlican/engine/index_service"
+    "github.com/zlican/engine/internal/kvdb"
+    "github.com/zlican/engine/types"
+    "log"
+    "fmt"
+)
 ```
 
 ## 快速开始
